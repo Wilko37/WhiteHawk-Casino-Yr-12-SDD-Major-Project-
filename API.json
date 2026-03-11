@@ -1,0 +1,2 @@
+
+GET /v4/sports/?apiKey={apiKey}
